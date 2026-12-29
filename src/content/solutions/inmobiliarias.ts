@@ -23,6 +23,8 @@ interface AgencyWebCopy {
   faqTitle: string;
   faq: [string, string][];
   form: { title: string; subtitle: string };
+  /** Calendario que aparece al enviar el formulario */
+  booking: { title: string; text: string };
 }
 
 export const AGENCY_WEB: Record<Language, AgencyWebCopy> = {
@@ -72,6 +74,7 @@ export const AGENCY_WEB: Record<Language, AgencyWebCopy> = {
       ["¿Podéis importar mis inmuebles?", "Si tu programa actual exporta un feed XML, lo revisamos y te decimos qué se puede importar y cuánto cuesta."],
     ],
     form: { title: "¿Tienes una inmobiliaria? Te llamamos", subtitle: "Déjanos tus datos y te enseñamos cómo quedaría la tuya. Es un servicio para agencias: aquí no vendemos ni alquilamos viviendas." },
+    booking: { title: "Ya tenemos tus datos. Elige cuándo te llamamos", text: "Son 20 minutos por teléfono. Si ninguna hora te va bien, te escribimos nosotros." },
   },
   en: {
     badge: "🏠 For real estate agencies",
@@ -119,5 +122,6 @@ export const AGENCY_WEB: Record<Language, AgencyWebCopy> = {
       ["Can you import my listings?", "If your current software exports an XML feed, we’ll review it and tell you what can be imported and what it costs."],
     ],
     form: { title: "Do you run an agency? We’ll call you", subtitle: "Leave your details and we’ll show you how yours could look. This service is for agencies: we don’t sell or rent homes here." },
+    booking: { title: "We’ve got your details. Pick a time for the call", text: "It takes 20 minutes by phone. If no time works for you, we’ll get in touch." },
   },
 };

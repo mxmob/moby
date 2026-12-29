@@ -6,13 +6,14 @@ import type { SectorCopy, SLang } from "@/content/sectors";
 import { UI } from "@/content/sectors/ui";
 import { getAttribution } from "@/lib/attribution";
 import { whatsappHref } from "@/lib/site";
+import { BookingWidget } from "./BookingWidget";
 
 /** Solicitud de demo → /api/demo → lead «demo» en el CRM de MobyApp con sector, tamaño, ciudad y UTM. */
 
 const input =
   "w-full px-4 py-3 rounded-xl bg-white/[0.04] border border-white/10 text-white placeholder:text-white/30 focus:outline-none focus:border-cyan-400/60 transition-colors";
 
-export function DemoForm({ lang, copy, landing }: { lang: SLang; copy: SectorCopy; landing: string }) {
+export function DemoForm({ lang, copy, landing, booking }: { lang: SLang; copy: SectorCopy; landing: string; booking?: { title: string; text: string } }) {
   const t = UI[lang].form;
   const f = copy.form;
   const [state, setState] = useState<"idle" | "sending" | "ok" | "error" | "invalid">("idle");
@@ -58,6 +59,17 @@ export function DemoForm({ lang, copy, landing }: { lang: SLang; copy: SectorCop
   }
 
   const wa = whatsappHref(copy.whatsappText);
+
+  // El lead ya está guardado: si hay agenda, elige día y hora sin salir de la página
+  if (state === "ok" && booking) {
+    return (
+      <div className="p-5 sm:p-8 rounded-2xl bg-white/[0.02] border border-white/10" role="status">
+        <p className="text-2xl font-bold text-white mb-2 text-center">{booking.title}</p>
+        <p className="text-white/70 mb-6 text-center">{booking.text}</p>
+        <BookingWidget lang={lang} />
+      </div>
+    );
+  }
 
   if (state === "ok") {
     return (

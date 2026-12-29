@@ -17,5 +17,9 @@ export const WHATSAPP = "34673885283";
 export const whatsappHref = (text?: string) =>
   WHATSAPP ? `https://wa.me/${WHATSAPP}${text ? `?text=${encodeURIComponent(text)}` : ""}` : "";
 
+/** Clave pública de Moby Booking (agenda de demos de MobyApp en Bridge). No da acceso a datos. */
+export const DEMO_BOOKING_KEY = "bk_pDp1wUWMQn4pGi4F";
+export const BOOKING_SCRIPT_URL = "https://booking.mobyapp.eu/v1/booking.js";
+
 export const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-QDQC5G6GMP";
 export const STORE_3D_URL = "https://3d.mobyapp.eu";
