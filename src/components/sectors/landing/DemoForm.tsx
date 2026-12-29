@@ -6,7 +6,7 @@ import type { SectorCopy, SLang } from "@/content/sectors";
 import { UI } from "@/content/sectors/ui";
 import { getAttribution } from "@/lib/attribution";
 import { whatsappHref } from "@/lib/site";
-import { BookingWidget } from "./BookingWidget";
+import { BookingWidget, type BookingCustomer } from "./BookingWidget";
 
 /** Solicitud de demo → /api/demo → lead «demo» en el CRM de MobyApp con sector, tamaño, ciudad y UTM. */
 
@@ -17,6 +17,7 @@ export function DemoForm({ lang, copy, landing, booking }: { lang: SLang; copy: 
   const t = UI[lang].form;
   const f = copy.form;
   const [state, setState] = useState<"idle" | "sending" | "ok" | "error" | "invalid">("idle");
+  const [customer, setCustomer] = useState<BookingCustomer | null>(null);
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -52,6 +53,7 @@ export function DemoForm({ lang, copy, landing, booking }: { lang: SLang; copy: 
           attribution: getAttribution(),
         }),
       });
+      if (res.ok) setCustomer({ name: v("name"), phone: v("phone").slice(0, 25), email });
       setState(res.ok ? "ok" : res.status === 422 ? "invalid" : "error");
     } catch {
       setState("error");
@@ -63,10 +65,10 @@ export function DemoForm({ lang, copy, landing, booking }: { lang: SLang; copy: 
   // El lead ya está guardado: si hay agenda, elige día y hora sin salir de la página
   if (state === "ok" && booking) {
     return (
-      <div className="p-5 sm:p-8 rounded-2xl bg-white/[0.02] border border-white/10" role="status">
-        <p className="text-2xl font-bold text-white mb-2 text-center">{booking.title}</p>
+      <div className="p-5 sm:p-8 rounded-2xl bg-white/[0.02] border border-white/10 scroll-mt-24">
+        <p role="status" className="text-2xl font-bold text-white mb-2 text-center">{booking.title}</p>
         <p className="text-white/70 mb-6 text-center">{booking.text}</p>
-        <BookingWidget lang={lang} />
+        <BookingWidget lang={lang} customer={customer} />
       </div>
     );
   }
