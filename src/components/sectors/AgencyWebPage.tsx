@@ -20,12 +20,12 @@ export function AgencyWebPage({ lang }: { lang: Language }) {
 
   return (
     <main>
-      <section className="relative pt-32 pb-16 lg:pt-40 lg:pb-20">
+      <section className="relative pt-24 pb-16 sm:pt-32 lg:pt-40 lg:pb-20">
         <div className="absolute inset-0 pointer-events-none" style={{ background: "radial-gradient(ellipse at top, rgba(6,182,212,.12) 0%, transparent 55%)" }} />
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <span className="inline-block px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-sm font-medium mb-6">{c.badge}</span>
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">{c.h1}</h1>
-          <p className="text-lg sm:text-xl text-white/60 leading-relaxed max-w-2xl mx-auto mb-8">{c.subtitle}</p>
+          <span className="inline-block px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-sm font-medium mb-4 sm:mb-6">{c.badge}</span>
+          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4 sm:mb-6">{c.h1}</h1>
+          <p className="text-base sm:text-xl text-white/60 leading-relaxed max-w-2xl mx-auto mb-6 sm:mb-8">{c.subtitle}</p>
           <p className="text-white mb-2">
             <span className="text-5xl font-bold">{price}</span>
             <span className="text-xl text-white/70">{c.perMonth}</span>
