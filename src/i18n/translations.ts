@@ -228,12 +228,11 @@ export const translations = {
         inmobiliarias: {
           name: "Inmobiliarias", slug: "inmobiliarias",
           meta: { title: "Soluciones para Inmobiliarias | MobyApp", description: "CRM inmobiliario y automatización de leads." },
-          hero: { h1: "Sistemas para inmobiliarias que quieren vender más", subtitle: "CRM + automatización de leads + fichas profesionales." },
+          hero: { h1: "La web de tu inmobiliaria, con tus inmuebles siempre al día", subtitle: "Web con tu marca + panel de propiedades + CRM de compradores." },
           problem: "Leads que se pierden, seguimiento manual, fichas de propiedades que no venden.",
           solution: "Un sistema que centraliza todo: propiedades, clientes, seguimiento y conversión.",
-          services: ["CRM inmobiliario a medida", "Automatización de leads", "Fichas de propiedades optimizadas", "Matching automático cliente-propiedad", "Seguimiento automatizado", "Reporting de ventas"],
+          services: ["Web con tu marca", "Panel de propiedades", "CRM de compradores", "Dossier PDF", "Documentos prerrellenados", "Planificador de redes"],
           ctaTitle: "¿Tienes una inmobiliaria?",
-          caseStudy: { title: "Caso real", text: "Inmobiliaria en Madrid: +25% conversión de leads, 0 leads perdidos." },
         },
         negociosLocales: {
           name: "Negocios locales", slug: "negocios-locales",
@@ -500,12 +499,11 @@ export const translations = {
         inmobiliarias: {
           name: "Real Estate", slug: "inmobiliarias",
           meta: { title: "Solutions for Real Estate | MobyApp", description: "Real estate CRM and lead automation." },
-          hero: { h1: "Systems for real estate agencies that want to sell more", subtitle: "CRM + lead automation + professional listings." },
+          hero: { h1: "Your agency’s website, with listings that stay up to date", subtitle: "Website with your branding + property dashboard + buyer CRM." },
           problem: "Leads that get lost, manual tracking, listings that don't sell.",
           solution: "A system that centralizes everything: properties, clients, follow-up, and conversion.",
-          services: ["Custom real estate CRM", "Lead automation", "Optimized property listings", "Automatic client-property matching", "Automated follow-up", "Sales reporting"],
+          services: ["Website with your branding", "Property dashboard", "Buyer CRM", "PDF dossier", "Pre-filled documents", "Social media planner"],
           ctaTitle: "Do you run a real estate agency?",
-          caseStudy: { title: "Real case", text: "Real estate agency in Madrid: +25% lead conversion, 0 lost leads." },
         },
         negociosLocales: {
           name: "Local Businesses", slug: "negocios-locales",

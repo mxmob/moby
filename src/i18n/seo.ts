@@ -189,18 +189,18 @@ export const SEO: Record<PageKey, Record<Language, PageSeo>> = {
   },
   inmobiliarias: {
     es: {
-      title: "CRM inmobiliario y automatización de leads | MobyApp",
+      title: "Web para inmobiliarias con panel y CRM, 99 €/mes | MobyApp",
       description:
-        "CRM inmobiliario a medida, automatización de leads, fichas de propiedades optimizadas, matching cliente-propiedad y reporting de ventas para inmobiliarias.",
+        "Web para tu inmobiliaria con tu marca, buscador y fichas, más panel de propiedades y CRM de compradores. 99 €/mes + IVA, sin permanencia. Mira ejemplos reales.",
       name: "Inmobiliarias",
-      serviceType: "CRM y automatización para inmobiliarias",
+      serviceType: "Diseño web y CRM para inmobiliarias",
     },
     en: {
-      title: "Real estate CRM and lead automation | MobyApp",
+      title: "Real estate agency websites with CRM, €99/month | MobyApp",
       description:
-        "Custom real estate CRM, lead automation, optimized property listings, automatic client-property matching and sales reporting for real estate agencies.",
+        "A website for your agency with your branding, search and listings, plus a property dashboard and buyer CRM. €99/month + VAT, no lock-in. See live examples.",
       name: "Real estate",
-      serviceType: "CRM and automation for real estate agencies",
+      serviceType: "Web design and CRM for real estate agencies",
     },
   },
   negociosLocales: {

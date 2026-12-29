@@ -46,6 +46,7 @@ export function CookieBanner() {
 
   const btn =
     "h-11 px-4 rounded-full text-sm font-semibold text-white bg-white/10 border border-white/20 hover:bg-white/15 hover:border-cyan-400/50 transition-colors";
+  const bannerBtn = btn.replace("h-11 px-4", "h-10 px-1 sm:h-11 sm:px-4").replace("text-sm", "text-[13px] sm:text-sm");
   const policyLink = (
     <Link href={href("/cookies")} className="text-cyan-400 underline underline-offset-2 hover:text-cyan-300">
       {t("cookies.policy")}
@@ -59,20 +60,21 @@ export function CookieBanner() {
         aria-label={t("cookies.title")}
         className="fixed inset-x-3 bottom-3 sm:inset-x-auto sm:left-5 sm:bottom-5 z-[70] sm:max-w-[460px]"
       >
-        <div className="rounded-2xl bg-[#0a0a1a]/95 backdrop-blur-xl border border-white/10 p-5 sm:p-6 shadow-2xl shadow-black/60">
-          <div className="h-0.5 w-16 rounded-full bg-gradient-to-r from-cyan-500 to-violet-600 mb-4" aria-hidden="true" />
-          <p className="text-white font-semibold text-lg">{t("cookies.title")}</p>
-          <p className="mt-2 text-sm text-white/70 leading-relaxed">
+        <div className="rounded-2xl bg-[#0a0a1a]/95 backdrop-blur-xl border border-white/10 p-3.5 sm:p-6 shadow-2xl shadow-black/60">
+          <div className="hidden sm:block h-0.5 w-16 rounded-full bg-gradient-to-r from-cyan-500 to-violet-600 mb-4" aria-hidden="true" />
+          {/* En móvil el aviso va compacto para no tapar el contenido; los tres botones mantienen el mismo peso */}
+          <p className="text-white font-semibold text-sm sm:text-lg">{t("cookies.title")}</p>
+          <p className="mt-1 sm:mt-2 text-xs sm:text-sm text-white/70 leading-snug sm:leading-relaxed">
             {t("cookies.text")} {policyLink}
           </p>
-          <div className="mt-4 grid grid-cols-1 min-[400px]:grid-cols-3 gap-2">
-            <button type="button" onClick={() => decide({ analytics: false })} className={btn}>
+          <div className="mt-3 sm:mt-4 grid grid-cols-3 gap-2">
+            <button type="button" onClick={() => decide({ analytics: false })} className={bannerBtn}>
               {t("cookies.reject")}
             </button>
-            <button type="button" onClick={() => decide({ analytics: true })} className={btn}>
+            <button type="button" onClick={() => decide({ analytics: true })} className={bannerBtn}>
               {t("cookies.accept")}
             </button>
-            <button type="button" onClick={() => setSettings(true)} className={btn}>
+            <button type="button" onClick={() => setSettings(true)} className={bannerBtn}>
               {t("cookies.configure")}
             </button>
           </div>
