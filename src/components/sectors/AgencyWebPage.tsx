@@ -101,7 +101,7 @@ export function AgencyWebPage({ lang }: { lang: Language }) {
             <h2 className={`${h2} mb-3`}>{c.form.title}</h2>
             <p className="text-white/60 text-lg">{c.form.subtitle}</p>
           </div>
-          <DemoForm lang={lang} copy={formCopy} landing={localePath(lang, "/soluciones/inmobiliarias")} />
+          <DemoForm lang={lang} copy={formCopy} landing={localePath(lang, "/soluciones/inmobiliarias")} booking={c.booking} />
         </div>
       </section>
     </main>
