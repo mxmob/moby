@@ -231,7 +231,7 @@ export const translations = {
           hero: { h1: "La web de tu inmobiliaria, con tus inmuebles siempre al día", subtitle: "Web con tu marca + panel de propiedades + CRM de compradores." },
           problem: "Leads que se pierden, seguimiento manual, fichas de propiedades que no venden.",
           solution: "Un sistema que centraliza todo: propiedades, clientes, seguimiento y conversión.",
-          services: ["Web con tu marca", "Panel de propiedades", "CRM de compradores", "Dossier PDF", "Documentos prerrellenados", "Planificador de redes"],
+          services: ["Web con tu marca", "Panel de propiedades", "CRM de compradores", "Dossier PDF", "Documentos prerrellenados"],
           ctaTitle: "¿Tienes una inmobiliaria?",
         },
         negociosLocales: {
@@ -502,7 +502,7 @@ export const translations = {
           hero: { h1: "Your agency’s website, with listings that stay up to date", subtitle: "Website with your branding + property dashboard + buyer CRM." },
           problem: "Leads that get lost, manual tracking, listings that don't sell.",
           solution: "A system that centralizes everything: properties, clients, follow-up, and conversion.",
-          services: ["Website with your branding", "Property dashboard", "Buyer CRM", "PDF dossier", "Pre-filled documents", "Social media planner"],
+          services: ["Website with your branding", "Property dashboard", "Buyer CRM", "PDF dossier", "Pre-filled documents"],
           ctaTitle: "Do you run a real estate agency?",
         },
         negociosLocales: {
