@@ -47,7 +47,7 @@ export const INMOBILIARIAS: Record<SLang, SectorCopy> = {
     faq: [
       ["¿Puedo usarlo con mi web actual?", "Sí. Las propiedades se pueden publicar en tu web mediante nuestra API y los formularios crear contactos en el CRM. Si no tienes web, también te la hacemos."],
       ["¿Los contratos son válidos tal cual?", "Son plantillas de partida prerrellenadas con los datos de la ficha. Revísalas siempre (o tu asesor) antes de firmar."],
-      ["¿Cuánto cuesta?", "99 €/mes + IVA por la web y el panel, sin permanencia, más un alta única de 390 € + IVA con la web montada y tu cartera cargada. Es el precio de lanzamiento para las 10 primeras inmobiliarias. El planificador de redes se contrata aparte."],
+      ["¿Cuánto cuesta?", "99 €/mes + IVA por la web y el panel, sin permanencia, más un alta única de 390 € + IVA con la web montada y tu cartera cargada. El planificador de redes se contrata aparte."],
     ],
     form: { title: "Pide tu demo gratuita", subtitle: "Te enseñamos una inmobiliaria de demostración con propiedades, dossier y CRM.", sectors: [["inmobiliaria", "Inmobiliaria"]], sizeLabel: "Número de agentes", sizeKey: "agentes" },
     ogSubtitle: "Propiedades · Dossier PDF · Contratos · Instagram · CRM",
@@ -97,7 +97,7 @@ export const INMOBILIARIAS: Record<SLang, SectorCopy> = {
     faq: [
       ["El puc fer servir amb el meu web?", "Sí. Les propietats es poden publicar al web via la nostra API i els formularis creen contactes al CRM."],
       ["Els contractes són vàlids tal qual?", "Són plantilles de partida emplenades amb les dades de la fitxa. Revisa-les sempre abans de signar."],
-      ["Quant costa?", "99 €/mes + IVA pel web i el panell, sense permanència, més una alta única de 390 € + IVA amb el web muntat i la teva cartera carregada. És el preu de llançament per a les 10 primeres immobiliàries. El planificador de xarxes es contracta a part."],
+      ["Quant costa?", "99 €/mes + IVA pel web i el panell, sense permanència, més una alta única de 390 € + IVA amb el web muntat i la teva cartera carregada. El planificador de xarxes es contracta a part."],
     ],
     form: { title: "Demana la teva demo gratuïta", subtitle: "T’ensenyem una immobiliària de demostració amb propietats, dossier i CRM.", sectors: [["inmobiliaria", "Immobiliària"]], sizeLabel: "Nombre d’agents", sizeKey: "agentes" },
     ogSubtitle: "Propietats · Dossier PDF · Contractes · Instagram · CRM",
@@ -147,7 +147,7 @@ export const INMOBILIARIAS: Record<SLang, SectorCopy> = {
     faq: [
       ["Can I use it with my current website?", "Yes. Listings can be published on your site through our API and forms create CRM contacts."],
       ["Are the contracts ready to sign?", "They’re starting templates pre-filled from the listing. Always review them before signing."],
-      ["How much does it cost?", "€99/month + VAT for the website and dashboard, with no lock-in, plus a one-off €390 + VAT setup with your website built and your listings loaded. This is the launch price for the first 10 agencies. The social media planner is billed separately."],
+      ["How much does it cost?", "€99/month + VAT for the website and dashboard, with no lock-in, plus a one-off €390 + VAT setup with your website built and your listings loaded. The social media planner is billed separately."],
     ],
     form: { title: "Book your free demo", subtitle: "We’ll show you a demo agency with listings, dossier and CRM.", sectors: [["inmobiliaria", "Real estate agency"]], sizeLabel: "Number of agents", sizeKey: "agentes" },
     ogSubtitle: "Listings · PDF dossier · Contracts · Instagram · CRM",

@@ -5,7 +5,7 @@ import type { Language } from "@/i18n/translations";
  * Misma regla que las landings de sector: solo se afirma lo que existe hoy, sin cifras ni testimonios inventados.
  */
 
-/** Cuota mensual sin IVA. El alta (390 €) y la oferta de lanzamiento están en los textos de abajo, en `sectors/inmobiliarias.ts` y en `seo.ts`. */
+/** Cuota mensual sin IVA. El alta (390 €) está en los textos de abajo, en `sectors/inmobiliarias.ts` y en `seo.ts`. */
 export const AGENCY_WEB_PRICE = 99;
 
 interface AgencyWebCopy {
@@ -33,7 +33,7 @@ export const AGENCY_WEB: Record<Language, AgencyWebCopy> = {
     h1: "La web de tu inmobiliaria, con tus inmuebles siempre al día",
     subtitle: "Una web con tu marca y un panel para gestionar propiedades y compradores. Cambias un inmueble en el panel y se actualiza en la web.",
     perMonth: "/mes + IVA",
-    priceNote: "Precio de lanzamiento para las 10 primeras inmobiliarias, sin permanencia. Alta única: 390 € + IVA, con la web montada y tu cartera cargada.",
+    priceNote: "Sin permanencia. Alta única: 390 € + IVA, con la web montada y tu cartera cargada.",
     ctaCall: "Quiero que me llaméis",
     ctaWhatsapp: "Escríbenos por WhatsApp",
     whatsappText: "Hola, tengo una inmobiliaria y me interesa la web por 99 €/mes.",
@@ -68,7 +68,7 @@ export const AGENCY_WEB: Record<Language, AgencyWebCopy> = {
     },
     faqTitle: "Preguntas frecuentes",
     faq: [
-      ["¿Qué pago exactamente?", "Un alta única de 390 € + IVA, que incluye montar la web y cargar tu cartera, y 99 €/mes + IVA por la web y el panel. Es el precio de lanzamiento para las 10 primeras inmobiliarias."],
+      ["¿Qué pago exactamente?", "Un alta única de 390 € + IVA, que incluye montar la web y cargar tu cartera, y 99 €/mes + IVA por la web y el panel."],
       ["¿Incluye las redes sociales?", "No. El planificador de redes es opcional y se contrata aparte."],
       ["¿Hay permanencia?", "No. Cancelas cuando quieras."],
       ["Ya tengo web, ¿me sirve?", "Sí. Podemos hacerte una nueva o conectar el panel a la que ya tienes mediante nuestra API."],
@@ -82,7 +82,7 @@ export const AGENCY_WEB: Record<Language, AgencyWebCopy> = {
     h1: "Your agency’s website, with listings that stay up to date",
     subtitle: "A website with your branding and a dashboard to manage properties and buyers. Change a listing in the dashboard and the website updates.",
     perMonth: "/month + VAT",
-    priceNote: "Launch price for the first 10 agencies, no lock-in. One-off setup: €390 + VAT, with your website built and your listings loaded.",
+    priceNote: "No lock-in. One-off setup: €390 + VAT, with your website built and your listings loaded.",
     ctaCall: "Call me back",
     ctaWhatsapp: "Message us on WhatsApp",
     whatsappText: "Hi, I run a real estate agency and I’m interested in the €99/month website.",
@@ -117,7 +117,7 @@ export const AGENCY_WEB: Record<Language, AgencyWebCopy> = {
     },
     faqTitle: "Frequently asked questions",
     faq: [
-      ["What exactly do I pay?", "A one-off setup fee of €390 + VAT, which covers building the website and loading your listings, plus €99/month + VAT for the website and dashboard. This is the launch price for the first 10 agencies."],
+      ["What exactly do I pay?", "A one-off setup fee of €390 + VAT, which covers building the website and loading your listings, plus €99/month + VAT for the website and dashboard."],
       ["Is social media included?", "No. The social media planner is optional and billed separately."],
       ["Is there a lock-in period?", "No. Cancel whenever you like."],
       ["I already have a website. Does it work for me?", "Yes. We can build a new one or connect the dashboard to your current site through our API."],
