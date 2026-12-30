@@ -5,7 +5,7 @@ import type { Language } from "@/i18n/translations";
  * Misma regla que las landings de sector: solo se afirma lo que existe hoy, sin cifras ni testimonios inventados.
  */
 
-/** Cuota mensual sin IVA. Único sitio donde se cambia el precio de esta página. */
+/** Cuota mensual sin IVA. El alta (390 €) y la oferta de lanzamiento están en los textos de abajo, en `sectors/inmobiliarias.ts` y en `seo.ts`. */
 export const AGENCY_WEB_PRICE = 99;
 
 interface AgencyWebCopy {
@@ -33,7 +33,7 @@ export const AGENCY_WEB: Record<Language, AgencyWebCopy> = {
     h1: "La web de tu inmobiliaria, con tus inmuebles siempre al día",
     subtitle: "Una web con tu marca y un panel para gestionar propiedades y compradores. Cambias un inmueble en el panel y se actualiza en la web.",
     perMonth: "/mes + IVA",
-    priceNote: "Sin permanencia. El alta y la carga inicial de inmuebles se presupuestan aparte, antes de empezar.",
+    priceNote: "Precio de lanzamiento para las 10 primeras inmobiliarias, sin permanencia. Alta única: 390 € + IVA, con la web montada y tu cartera cargada.",
     ctaCall: "Quiero que me llaméis",
     ctaWhatsapp: "Escríbenos por WhatsApp",
     whatsappText: "Hola, tengo una inmobiliaria y me interesa la web por 99 €/mes.",
@@ -54,7 +54,7 @@ export const AGENCY_WEB: Record<Language, AgencyWebCopy> = {
         { title: "CRM de compradores", text: "Los formularios de la web entran solos, con el inmueble de origen." },
         { title: "Dossier PDF", text: "De cada propiedad, con enlace para compartir por WhatsApp o email." },
         { title: "Documentos prerrellenados", text: "Hoja de visita, encargo u oferta desde la ficha, para revisar antes de firmar." },
-        { title: "Planificador de redes", text: "Prepara las publicaciones de tus inmuebles desde el mismo panel." },
+        { title: "Montaje incluido en el alta", text: "Montamos la web con tu marca y cargamos tu cartera para que empieces con todo listo." },
       ],
       more: "Ver el panel en detalle",
     },
@@ -68,10 +68,11 @@ export const AGENCY_WEB: Record<Language, AgencyWebCopy> = {
     },
     faqTitle: "Preguntas frecuentes",
     faq: [
-      ["¿Qué pago exactamente?", "99 €/mes + IVA por la web y el panel. El alta y la carga inicial dependen de tu cartera: te damos un presupuesto cerrado antes de empezar."],
+      ["¿Qué pago exactamente?", "Un alta única de 390 € + IVA, que incluye montar la web y cargar tu cartera, y 99 €/mes + IVA por la web y el panel. Es el precio de lanzamiento para las 10 primeras inmobiliarias."],
+      ["¿Incluye las redes sociales?", "No. El planificador de redes es opcional y se contrata aparte."],
       ["¿Hay permanencia?", "No. Cancelas cuando quieras."],
       ["Ya tengo web, ¿me sirve?", "Sí. Podemos hacerte una nueva o conectar el panel a la que ya tienes mediante nuestra API."],
-      ["¿Podéis importar mis inmuebles?", "Si tu programa actual exporta un feed XML, lo revisamos y te decimos qué se puede importar y cuánto cuesta."],
+      ["¿Podéis importar mis inmuebles?", "Si tu programa actual exporta un feed XML, lo revisamos antes de empezar y te decimos qué se puede importar."],
     ],
     form: { title: "¿Tienes una inmobiliaria? Te llamamos", subtitle: "Déjanos tus datos y te enseñamos cómo quedaría la tuya. Es un servicio para agencias: aquí no vendemos ni alquilamos viviendas." },
     booking: { title: "Ya tenemos tus datos. Elige cuándo te llamamos", text: "Son 20 minutos por teléfono. Si ninguna hora te va bien, te escribimos nosotros." },
@@ -81,7 +82,7 @@ export const AGENCY_WEB: Record<Language, AgencyWebCopy> = {
     h1: "Your agency’s website, with listings that stay up to date",
     subtitle: "A website with your branding and a dashboard to manage properties and buyers. Change a listing in the dashboard and the website updates.",
     perMonth: "/month + VAT",
-    priceNote: "No lock-in. Setup and the initial listing upload are quoted separately, before we start.",
+    priceNote: "Launch price for the first 10 agencies, no lock-in. One-off setup: €390 + VAT, with your website built and your listings loaded.",
     ctaCall: "Call me back",
     ctaWhatsapp: "Message us on WhatsApp",
     whatsappText: "Hi, I run a real estate agency and I’m interested in the €99/month website.",
@@ -102,7 +103,7 @@ export const AGENCY_WEB: Record<Language, AgencyWebCopy> = {
         { title: "Buyer CRM", text: "Website enquiries come in automatically, with the property attached." },
         { title: "PDF dossier", text: "For every property, with a link to share by WhatsApp or email." },
         { title: "Pre-filled documents", text: "Viewing sheets, mandates or offers from the listing, to review before signing." },
-        { title: "Social media planner", text: "Prepare posts about your listings from the same dashboard." },
+        { title: "Build included in setup", text: "We build the website with your branding and load your listings, so you start with everything ready." },
       ],
       more: "See the dashboard in detail",
     },
@@ -116,10 +117,11 @@ export const AGENCY_WEB: Record<Language, AgencyWebCopy> = {
     },
     faqTitle: "Frequently asked questions",
     faq: [
-      ["What exactly do I pay?", "€99/month + VAT for the website and dashboard. Setup and the initial upload depend on your portfolio: you get a fixed quote before we start."],
+      ["What exactly do I pay?", "A one-off setup fee of €390 + VAT, which covers building the website and loading your listings, plus €99/month + VAT for the website and dashboard. This is the launch price for the first 10 agencies."],
+      ["Is social media included?", "No. The social media planner is optional and billed separately."],
       ["Is there a lock-in period?", "No. Cancel whenever you like."],
       ["I already have a website. Does it work for me?", "Yes. We can build a new one or connect the dashboard to your current site through our API."],
-      ["Can you import my listings?", "If your current software exports an XML feed, we’ll review it and tell you what can be imported and what it costs."],
+      ["Can you import my listings?", "If your current software exports an XML feed, we’ll review it before we start and tell you what can be imported."],
     ],
     form: { title: "Do you run an agency? We’ll call you", subtitle: "Leave your details and we’ll show you how yours could look. This service is for agencies: we don’t sell or rent homes here." },
     booking: { title: "We’ve got your details. Pick a time for the call", text: "It takes 20 minutes by phone. If no time works for you, we’ll get in touch." },

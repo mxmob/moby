@@ -191,14 +191,14 @@ export const SEO: Record<PageKey, Record<Language, PageSeo>> = {
     es: {
       title: "Web para inmobiliarias con panel y CRM, 99 €/mes | MobyApp",
       description:
-        "Web para tu inmobiliaria con tu marca, buscador y fichas, más panel de propiedades y CRM de compradores. 99 €/mes + IVA, sin permanencia. Mira ejemplos reales.",
+        "Web para tu inmobiliaria con tu marca, buscador y fichas, más panel de propiedades y CRM de compradores. 99 €/mes + IVA y alta de 390 €. Mira ejemplos reales.",
       name: "Inmobiliarias",
       serviceType: "Diseño web y CRM para inmobiliarias",
     },
     en: {
       title: "Real estate agency websites with CRM, €99/month | MobyApp",
       description:
-        "A website for your agency with your branding, search and listings, plus a property dashboard and buyer CRM. €99/month + VAT, no lock-in. See live examples.",
+        "A website for your agency with your branding, search and listings, plus a property dashboard and buyer CRM. €99/month + VAT and a €390 setup. See live examples.",
       name: "Real estate",
       serviceType: "Web design and CRM for real estate agencies",
     },
